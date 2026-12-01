@@ -1,0 +1,13 @@
+name = 'kees nwagwu'
+
+age= 21
+
+is_student  =  True
+
+height = 5.11
+
+Hobbies  = ['cooking','working out','sleeping',]
+
+name_and_age= f'my name is {name} and i am {age} years old'
+
+print(name_and_age)
